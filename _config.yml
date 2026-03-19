@@ -20,7 +20,7 @@ description: "Class of 2026"
 owner_name: Open Coding Society 
 github_username: open-coding-society 
 github_repo: "It-s-the-final-Project" 
-baseurl: "/It-s-the-final-Project/" 
+baseurl: "/itfp" 
 future: true
 
 # Exclude from Jekyll watch - these are processed by our conversion scripts
